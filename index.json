@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T13:00:51",
+ "updated": "2026-11-30T17:54:17",
  "tunes": [
   {
    "path": "tunes/All Motor/FWD Import 1__na__4 Cyl FWD All Motor__Fwd/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
@@ -9460,7 +9460,7 @@
   },
   {
    "path": "tunes/Pro Mod/Pro Mod 16__blower__Pro Mod Blower__Slick36/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
-   "sha": "2fa6453a11cc8193",
+   "sha": "d82f1ac845a0036b",
    "class": "Pro Mod",
    "car": "Pro Mod 16",
    "engine": "Pro Mod Blower",
@@ -9470,10 +9470,10 @@
    "adder": "blower",
    "cond": "SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp",
    "dt": "Converter",
-   "et": 5.5734,
-   "mph": 253.249771,
-   "sixty": 0.904660165,
-   "date": "2026-11-30T04:43:54",
+   "et": 5.5668,
+   "mph": 253.640259,
+   "sixty": 0.9052272,
+   "date": "2026-11-30T17:54:11",
    "kind": "winning"
   },
   {
