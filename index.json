@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T06:54:02",
+ "updated": "2026-11-30T07:05:20",
  "tunes": [
   {
    "path": "tunes/All Motor/FWD Import 1__na__4 Cyl FWD All Motor__Fwd/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
@@ -9271,6 +9271,24 @@
    "kind": "winning"
   },
   {
+   "path": "tunes/Pro Mod/Pro Mod 16__turbo__Pro Mod Turbo__Slick36/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
+   "sha": "6ab1ac648b12fbb8",
+   "class": "Pro Mod",
+   "car": "Pro Mod 16",
+   "engine": "Pro Mod Turbo",
+   "engineId": 1,
+   "tire": "Slick36",
+   "carId": 124,
+   "adder": "turbo",
+   "cond": "SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp",
+   "dt": "Converter",
+   "et": 5.5128,
+   "mph": 262.782318,
+   "sixty": 0.921418965,
+   "date": "2026-11-30T07:05:15",
+   "kind": "winning"
+  },
+  {
    "path": "tunes/Pro Mod/Pro Mod 17__blower__Pro Mod Blower__Slick36/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
    "sha": "c40a6024af72bcd8",
    "class": "Pro Mod",
@@ -17913,6 +17931,7 @@
   "118_24": "eb51f130a680070b",
   "118_28": "eb51f130a680070b",
   "124_0": "f3aff8af61c23a47",
+  "124_1": "f3aff8af61c23a47",
   "125_0": "9b08d048de4629a4",
   "126_0": "9e76faceeab10d64",
   "127_0": "3066a5b5765441d4",
