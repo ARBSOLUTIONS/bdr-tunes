@@ -21,15 +21,15 @@
   "bias": 0.5,
   "isAutomatic": false,
   "Stiffness": 0.5,
-  "Ratio1": 5.575,
-  "Ratio2": 5.1,
-  "Ratio3": 4.575,
-  "Ratio4": 4.35,
+  "Ratio1": 5.8,
+  "Ratio2": 5.25,
+  "Ratio3": 4.675,
+  "Ratio4": 4.4,
   "Ratio5": 3.75,
   "Ratio6": 1.55,
   "Ratio7": 1.48,
   "RatioF": 0.725,
-  "Timing1": 16.3,
+  "Timing1": 14.0,
   "Timing2": 15.7,
   "Timing3": 19.7,
   "Timing4": 29.2,
@@ -146,5 +146,5 @@
   "ConverterAmount4": 77.0,
   "ConverterAmount5": 74.0,
   "ConverterAmount6": 74.0,
-  "Name": "BDR - Outlaw 17 - Pro 275 Blower - Converter - 5.653"
+  "Name": "BDR - Outlaw 17 - Pro 275 Blower - Converter - 5.638"
 }
