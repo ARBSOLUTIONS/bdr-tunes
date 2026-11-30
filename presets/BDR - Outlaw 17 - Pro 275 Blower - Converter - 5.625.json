@@ -56,11 +56,11 @@
   "FRBump": 2050.0,
   "FRRebound": 6200.0,
   "RLForce": 18200.0,
-  "RLLength": 0.17,
+  "RLLength": 0.18,
   "RLBump": 7450.0,
   "RLRebound": 4800.0,
   "RRForce": 18200.0,
-  "RRLength": 0.17,
+  "RRLength": 0.18,
   "RRBump": 7650.0,
   "RRRebound": 5200.0,
   "SponsorL": 0,
@@ -146,5 +146,5 @@
   "ConverterAmount4": 77.0,
   "ConverterAmount5": 74.0,
   "ConverterAmount6": 74.0,
-  "Name": "BDR - Outlaw 17 - Pro 275 Blower - Converter - 5.638"
+  "Name": "BDR - Outlaw 17 - Pro 275 Blower - Converter - 5.625"
 }
