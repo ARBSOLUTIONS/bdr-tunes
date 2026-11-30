@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T03:50:54",
+ "updated": "2026-11-30T01:38:29",
  "tunes": [
   {
    "path": "tunes/All Motor/FWD Import 1__na__4 Cyl FWD All Motor__Fwd/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
@@ -7771,6 +7771,24 @@
    "date": "2026-11-13T08:36:25",
    "kind": "winning",
    "preset": "presets/BDR - Pro Mod 1 - Pro Diesel - Converter - 5.755.json"
+  },
+  {
+   "path": "tunes/Pro Diesel/Pro Mod 2__nitrous__Pro Diesel__Slick36/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
+   "sha": "7b165d957ae7f87c",
+   "class": "Pro Diesel",
+   "car": "Pro Mod 2",
+   "engine": "Pro Diesel",
+   "engineId": 8,
+   "tire": "Slick36",
+   "carId": 37,
+   "adder": "nitrous",
+   "cond": "SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp",
+   "dt": "Converter",
+   "et": 5.7412,
+   "mph": 246.651657,
+   "sixty": 0.9352421,
+   "date": "2026-11-30T01:38:18",
+   "kind": "winning"
   },
   {
    "path": "tunes/Pro Import Big Block/Extreme Import 1__turbo__6 Cylinder Pro Import Big Block__Slick36/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
@@ -18152,6 +18170,7 @@
   "37_5": "bde08595696a46b8",
   "37_6": "bde08595696a46b8",
   "37_7": "bde08595696a46b8",
+  "37_8": "bde08595696a46b8",
   "37_84": "bde08595696a46b8",
   "37_85": "bde08595696a46b8",
   "37_86": "bde08595696a46b8",
