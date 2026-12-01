@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T07:45:23",
+ "updated": "2026-12-01T20:51:40",
  "tunes": [
   {
    "path": "tunes/All Motor/FWD Import 1__na__4 Cyl FWD All Motor__Fwd/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
@@ -6253,6 +6253,25 @@
    "preset": "presets/BDR - Outlaw 17 - Pro 275 Twin Turbo - Clutch - 5.692.json"
   },
   {
+   "path": "tunes/Pro 275/Outlaw 17__turbo__Pro 275 Twin Turbo__Radial275/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
+   "sha": "33e71294dbbe122e",
+   "class": "Pro 275",
+   "car": "Outlaw 17",
+   "engine": "Pro 275 Twin Turbo",
+   "engineId": 11,
+   "tire": "Radial275",
+   "carId": 20,
+   "adder": "turbo",
+   "cond": "SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp",
+   "dt": "Converter",
+   "et": 5.6569,
+   "mph": 241.252991,
+   "sixty": 0.9252955,
+   "date": "2026-12-01T20:51:26",
+   "kind": "fastest",
+   "preset": "presets/BDR - Outlaw 17 - Pro 275 Twin Turbo - Converter - 5.657.json"
+  },
+  {
    "path": "tunes/Pro 275/Outlaw 18__blower__Pro 275 Blower__Radial275/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
    "sha": "627f3a462a555f9a",
    "class": "Pro 275",
@@ -10400,7 +10419,8 @@
    "mph": 250.382416,
    "sixty": 0.9067479,
    "date": "2026-11-30T05:59:04",
-   "kind": "winning"
+   "kind": "winning",
+   "preset": "presets/BDR - Pro Mod 20 - Pro Mod Blower - Converter - 5.601.json"
   },
   {
    "path": "tunes/Pro Mod/Pro Mod 20__centrifugal__Pro Mod Centrifugal__Slick36/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
@@ -10418,7 +10438,8 @@
    "mph": 253.855591,
    "sixty": 0.90770185,
    "date": "2026-11-30T08:57:37",
-   "kind": "fastest"
+   "kind": "fastest",
+   "preset": "presets/BDR - Pro Mod 20 - Pro Mod Centrifugal - Converter - 5.562.json"
   },
   {
    "path": "tunes/Pro Mod/Pro Mod 20__nitrous__Pro Mod Nitrous__Slick36/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
@@ -10454,7 +10475,8 @@
    "mph": 265.192444,
    "sixty": 0.9127684,
    "date": "2026-11-30T18:27:20",
-   "kind": "winning"
+   "kind": "winning",
+   "preset": "presets/BDR - Pro Mod 20 - Pro Mod Turbo - Converter - 5.481.json"
   },
   {
    "path": "tunes/Pro Mod/Pro Mod 21__blower__Pro Mod Blower__Slick36/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
