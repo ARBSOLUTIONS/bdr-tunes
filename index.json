@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T07:28:11",
+ "updated": "2026-12-02T07:43:15",
  "tunes": [
   {
    "path": "tunes/All Motor/FWD Import 1__na__4 Cyl FWD All Motor__Fwd/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
@@ -7025,6 +7025,25 @@
    "date": "2026-11-23T22:58:36",
    "kind": "winning",
    "preset": "presets/BDR - Outlaw 24 - Pro 275 Twin Turbo - Clutch - 5.669.json"
+  },
+  {
+   "path": "tunes/Pro 275/Outlaw 24__turbo__Pro 275 Twin Turbo__Radial275/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
+   "sha": "9607b8177d1898cb",
+   "class": "Pro 275",
+   "car": "Outlaw 24",
+   "engine": "Pro 275 Twin Turbo",
+   "engineId": 11,
+   "tire": "Radial275",
+   "carId": 104,
+   "adder": "turbo",
+   "cond": "SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp",
+   "dt": "Converter",
+   "et": 5.6217,
+   "mph": 244.10379,
+   "sixty": 0.8936247,
+   "date": "2026-12-02T07:43:08",
+   "kind": "fastest",
+   "preset": "presets/BDR - Outlaw 24 - Pro 275 Twin Turbo - Converter - 5.622.json"
   },
   {
    "path": "tunes/Pro 275/Outlaw 25__blower__Pro 275 Blower__Radial275/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
