@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T23:14:40",
+ "updated": "2026-12-03T03:55:03",
  "tunes": [
   {
    "path": "tunes/All Motor/FWD Import 1__na__4 Cyl FWD All Motor__Fwd/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
@@ -6596,7 +6596,7 @@
   },
   {
    "path": "tunes/Pro 275/Outlaw 19__centrifugal__Pro 275 Centrifugal__Radial275/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
-   "sha": "96e9d08ec3d61f8e",
+   "sha": "92d893ed97bd4a62",
    "class": "Pro 275",
    "car": "Outlaw 19",
    "engine": "Pro 275 Centrifugal",
@@ -6606,12 +6606,12 @@
    "adder": "centrifugal",
    "cond": "SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp",
    "dt": "Converter",
-   "et": 5.7046,
-   "mph": 239.633423,
-   "sixty": 0.919930458,
-   "date": "2026-12-02T17:54:55",
+   "et": 5.6231,
+   "mph": 246.373825,
+   "sixty": 0.9160751,
+   "date": "2026-12-03T03:54:40",
    "kind": "fastest",
-   "preset": "presets/BDR - Outlaw 19 - Pro 275 Centrifugal - Converter - 5.705.json"
+   "preset": "presets/BDR - Outlaw 19 - Pro 275 Centrifugal - Converter - 5.623.json"
   },
   {
    "path": "tunes/Pro 275/Outlaw 19__nitrous__Pro 275 Nitrous__Radial275/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
@@ -10385,25 +10385,6 @@
    "date": "2026-11-16T03:29:39",
    "kind": "fastest",
    "preset": "presets/BDR - Pro Mod 13 - Pro Mod Nitrous - Converter - 5.855.json"
-  },
-  {
-   "path": "tunes/Pro Mod/Pro Mod 13__turbo__6 Cylinder Pro Import Big Block__Slick36/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
-   "sha": "18381d9901d44943",
-   "class": "Pro Mod",
-   "car": "Pro Mod 13",
-   "engine": "6 Cylinder Pro Import Big Block",
-   "engineId": 3,
-   "tire": "Slick36",
-   "carId": 81,
-   "adder": "turbo",
-   "cond": "SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp",
-   "dt": "Clutch",
-   "et": 6.0722,
-   "mph": 252.44339,
-   "sixty": 0.8802441,
-   "date": "2026-11-23T14:35:14",
-   "kind": "fastest",
-   "preset": "presets/BDR - Pro Mod 13 - 6 Cylinder Pro Import Big Block - Clutch - 6.072.json"
   },
   {
    "path": "tunes/Pro Mod/Pro Mod 13__turbo__Pro Mod Turbo__Slick36/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
