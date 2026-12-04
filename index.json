@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:17:28",
+ "updated": "2026-12-04T04:27:41",
  "tunes": [
   {
    "path": "tunes/All Motor/FWD Import 1__na__4 Cyl FWD All Motor__Fwd/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
@@ -12287,7 +12287,7 @@
   },
   {
    "path": "tunes/Pro Mod/Pro Mod 2__turbo__Pro Mod Turbo__Slick36/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
-   "sha": "0c3d3ca9090b5f4e",
+   "sha": "83024a41963e2478",
    "class": "Pro Mod",
    "car": "Pro Mod 2",
    "engine": "Pro Mod Turbo",
