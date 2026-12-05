@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T08:11:56",
+ "updated": "2026-12-05T08:20:42",
  "tunes": [
   {
    "path": "tunes/All Motor/FWD Import 1__na__4 Cyl FWD All Motor__Fwd/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
@@ -11375,6 +11375,25 @@
    "date": "2026-11-17T04:02:00",
    "kind": "winning",
    "preset": "presets/BDR - Extreme Import 8 - 4 Cyl Pro Import Small Block - Clutch - 5.825.json"
+  },
+  {
+   "path": "tunes/Pro Import Small Block/Extreme Import 8__turbo__4 Cyl Pro Import Small Block__Slick36/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
+   "sha": "cb5368d4ee6f0b11",
+   "class": "Pro Import Small Block",
+   "car": "Extreme Import 8",
+   "engine": "4 Cyl Pro Import Small Block",
+   "engineId": 38,
+   "tire": "Slick36",
+   "carId": 36,
+   "adder": "turbo",
+   "cond": "SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp",
+   "dt": "Converter",
+   "et": 5.7634,
+   "mph": 236.195709,
+   "sixty": 0.9214455,
+   "date": "2026-12-05T08:20:37",
+   "kind": "winning",
+   "preset": "presets/BDR - Extreme Import 8 - 4 Cyl Pro Import Small Block - Converter - 5.763.json"
   },
   {
    "path": "tunes/Pro Mod/Pro Mod 10__blower__Pro Mod Blower__Slick36/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
