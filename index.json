@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T00:53:44",
+ "updated": "2026-12-05T01:12:24",
  "tunes": [
   {
    "path": "tunes/All Motor/FWD Import 1__na__4 Cyl FWD All Motor__Fwd/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
@@ -10588,6 +10588,24 @@
    "date": "2026-11-16T22:19:12",
    "kind": "fastest",
    "preset": "presets/BDR - Extreme Import 5 - 6 Cylinder Pro Import Big Block - Converter - 5.613.json"
+  },
+  {
+   "path": "tunes/Pro Import Big Block/Extreme Import 6__turbo__6 Cylinder Pro Import Big Block__Slick36/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
+   "sha": "c7ebefa92830f721",
+   "class": "Pro Import Big Block",
+   "car": "Extreme Import 6",
+   "engine": "6 Cylinder Pro Import Big Block",
+   "engineId": 35,
+   "tire": "Slick36",
+   "carId": 64,
+   "adder": "turbo",
+   "cond": "SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp",
+   "dt": "Converter",
+   "et": 5.5967,
+   "mph": 257.5259,
+   "sixty": 0.9318474,
+   "date": "2026-12-05T01:12:19",
+   "kind": "fastest"
   },
   {
    "path": "tunes/Pro Import Big Block/Extreme Import 8__turbo__6 Cylinder Pro Import Big Block__Slick36/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
@@ -21597,6 +21615,7 @@
   "63_24": "7bfdd5a6f34f3087",
   "63_28": "7bfdd5a6f34f3087",
   "63_31": "7bfdd5a6f34f3087",
+  "64_35": "d4867de9d45f56c1",
   "66_43": "44ee176de42966f1",
   "66_44": "44ee176de42966f1",
   "66_45": "44ee176de42966f1",
