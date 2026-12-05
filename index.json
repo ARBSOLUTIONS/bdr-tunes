@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T12:17:04",
+ "updated": "2026-12-05T12:36:32",
  "tunes": [
   {
    "path": "tunes/All Motor/FWD Import 1__na__4 Cyl FWD All Motor__Fwd/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
@@ -20733,6 +20733,25 @@
    "date": "2026-11-27T03:22:19",
    "kind": "fastest",
    "preset": "presets/BDR - Outlaw 10 - X 275 Blower - Clutch - 6.700.json"
+  },
+  {
+   "path": "tunes/X275/Outlaw 10__blower__X 275 Blower__Radial275/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
+   "sha": "d0e8015a0a087df4",
+   "class": "X275",
+   "car": "Outlaw 10",
+   "engine": "X 275 Blower",
+   "engineId": 18,
+   "tire": "Radial275",
+   "carId": 25,
+   "adder": "blower",
+   "cond": "SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp",
+   "dt": "Converter",
+   "et": 6.6562,
+   "mph": 190.395355,
+   "sixty": 0.9844688,
+   "date": "2026-12-05T12:36:26",
+   "kind": "winning",
+   "preset": "presets/BDR - Outlaw 10 - X 275 Blower - Converter - 6.656.json"
   },
   {
    "path": "tunes/X275/Outlaw 11__blower__X 275 Blower__Radial275/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
