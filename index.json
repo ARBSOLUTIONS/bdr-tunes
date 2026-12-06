@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T04:14:15",
+ "updated": "2026-12-06T04:28:55",
  "tunes": [
   {
    "path": "tunes/All Motor/FWD Import 1__na__4 Cyl FWD All Motor__Fwd/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
@@ -21500,6 +21500,24 @@
    "kind": "fastest"
   },
   {
+   "path": "tunes/X275/Outlaw 21__turbo__X 275 Twin Turbo__Radial275/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
+   "sha": "8ed443e4e6b0185c",
+   "class": "X275",
+   "car": "Outlaw 21",
+   "engine": "X 275 Twin Turbo",
+   "engineId": 14,
+   "tire": "Radial275",
+   "carId": 84,
+   "adder": "turbo",
+   "cond": "SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp",
+   "dt": "Converter",
+   "et": 6.4347,
+   "mph": 204.169281,
+   "sixty": 0.979834855,
+   "date": "2026-12-06T04:28:49",
+   "kind": "winning"
+  },
+  {
    "path": "tunes/X275/Outlaw 22__blower__X 275 Blower__Radial275/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
    "sha": "d06c4a0104990c80",
    "class": "X275",
@@ -23157,6 +23175,7 @@
   "84_135": "24ad9339e7296fcf",
   "84_136": "24ad9339e7296fcf",
   "84_137": "24ad9339e7296fcf",
+  "84_14": "24ad9339e7296fcf",
   "84_18": "24ad9339e7296fcf",
   "84_21": "24ad9339e7296fcf",
   "84_22": "24ad9339e7296fcf",
