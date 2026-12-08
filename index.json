@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:11:32",
+ "updated": "2026-12-08T16:29:52",
  "tunes": [
   {
    "path": "tunes/All Motor/FWD Import 1__na__4 Cyl FWD All Motor__Fwd/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
@@ -21302,6 +21302,24 @@
    "kind": "fastest"
   },
   {
+   "path": "tunes/X275/Outlaw 14__nitrous__X275 Diesel__Radial275/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
+   "sha": "e82100e4b7c1dcd0",
+   "class": "X275",
+   "car": "Outlaw 14",
+   "engine": "X275 Diesel",
+   "engineId": 19,
+   "tire": "Radial275",
+   "carId": 69,
+   "adder": "nitrous",
+   "cond": "SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp",
+   "dt": "Converter",
+   "et": 6.4134,
+   "mph": 205.888947,
+   "sixty": 0.9827435,
+   "date": "2026-12-08T16:29:42",
+   "kind": "fastest"
+  },
+  {
    "path": "tunes/X275/Outlaw 14__turbo__X 275 Single Turbo__Radial275/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
    "sha": "a0eda8895e86e4c1",
    "class": "X275",
@@ -25751,6 +25769,7 @@
   "69_16": "d82f615e93d0cc5d",
   "69_17": "d82f615e93d0cc5d",
   "69_18": "d82f615e93d0cc5d",
+  "69_19": "d82f615e93d0cc5d",
   "69_21": "d82f615e93d0cc5d",
   "69_22": "d82f615e93d0cc5d",
   "69_23": "d82f615e93d0cc5d",
