@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T15:57:56",
+ "updated": "2026-12-09T16:10:42",
  "tunes": [
   {
    "path": "tunes/All Motor/FWD Import 1__na__4 Cyl FWD All Motor__Fwd/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
@@ -3871,6 +3871,24 @@
    "date": "2026-12-09T02:56:13",
    "kind": "fastest",
    "preset": "presets/BDR - Pro Mod 14 - Outlaw 275 Blower (2) - Converter - 5.524.json"
+  },
+  {
+   "path": "tunes/Outlaw 275/Pro Mod 14__centrifugal__Outlaw 275 Centrifugal (2)__Radial275/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
+   "sha": "0e5e6b51b499c40f",
+   "class": "Outlaw 275",
+   "car": "Pro Mod 14",
+   "engine": "Outlaw 275 Centrifugal (2)",
+   "engineId": 128,
+   "tire": "Radial275",
+   "carId": 94,
+   "adder": "centrifugal",
+   "cond": "SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp",
+   "dt": "Converter",
+   "et": 5.4749,
+   "mph": 247.181366,
+   "sixty": 0.853572667,
+   "date": "2026-12-09T16:10:34",
+   "kind": "winning"
   },
   {
    "path": "tunes/Outlaw 275/Pro Mod 14__turbo__Outlaw 275 Turbo (2)__Radial275/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
@@ -27387,6 +27405,7 @@
   "94_1": "1971c4b52f0d27e3",
   "94_124": "1971c4b52f0d27e3",
   "94_126": "1971c4b52f0d27e3",
+  "94_128": "1971c4b52f0d27e3",
   "94_2": "1971c4b52f0d27e3",
   "94_3": "1971c4b52f0d27e3",
   "94_4": "1971c4b52f0d27e3",
