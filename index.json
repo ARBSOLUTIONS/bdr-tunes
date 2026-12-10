@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T09:14:17",
+ "updated": "2026-12-10T09:45:08",
  "tunes": [
   {
    "path": "tunes/All Motor/FWD Import 1__na__4 Cyl FWD All Motor__Fwd/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
@@ -3217,6 +3217,24 @@
    "mph": 231.352615,
    "sixty": 0.831542134,
    "date": "2026-12-10T09:14:09",
+   "kind": "winning"
+  },
+  {
+   "path": "tunes/Outlaw 275/Outlaw 22__blower__Outlaw 275 Blower (1)__Radial275/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
+   "sha": "1e495951675b5e82",
+   "class": "Outlaw 275",
+   "car": "Outlaw 22",
+   "engine": "Outlaw 275 Blower (1)",
+   "engineId": 125,
+   "tire": "Radial275",
+   "carId": 102,
+   "adder": "blower",
+   "cond": "SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp",
+   "dt": "Converter",
+   "et": 6.1819,
+   "mph": 224.335678,
+   "sixty": 0.888631344,
+   "date": "2026-12-10T09:45:00",
    "kind": "winning"
   },
   {
@@ -27223,6 +27241,7 @@
   "102_10": "d037706f8fd8ac59",
   "102_11": "d037706f8fd8ac59",
   "102_12": "d037706f8fd8ac59",
+  "102_125": "d037706f8fd8ac59",
   "102_13": "d037706f8fd8ac59",
   "102_14": "d037706f8fd8ac59",
   "102_15": "d037706f8fd8ac59",
