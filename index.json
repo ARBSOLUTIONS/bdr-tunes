@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:01:17",
+ "updated": "2026-12-10T14:15:10",
  "tunes": [
   {
    "path": "tunes/All Motor/FWD Import 1__na__4 Cyl FWD All Motor__Fwd/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
@@ -3837,6 +3837,24 @@
    "date": "2026-11-26T12:33:27",
    "kind": "winning",
    "preset": "presets/BDR - Outlaw 33 - Outlaw 275 Twin Turbo (1) - Clutch - 5.563.json"
+  },
+  {
+   "path": "tunes/Outlaw 275/Outlaw 34__blower__Outlaw 275 Blower (1)__Radial275/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
+   "sha": "5e454c6db062a2bf",
+   "class": "Outlaw 275",
+   "car": "Outlaw 34",
+   "engine": "Outlaw 275 Blower (1)",
+   "engineId": 125,
+   "tire": "Radial275",
+   "carId": 147,
+   "adder": "blower",
+   "cond": "SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp",
+   "dt": "Converter",
+   "et": 5.6038,
+   "mph": 231.902451,
+   "sixty": 0.8330915,
+   "date": "2026-12-10T14:15:03",
+   "kind": "winning"
   },
   {
    "path": "tunes/Outlaw 275/Outlaw 3__blower__Outlaw 275 Blower (1)__Radial275/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
@@ -27773,6 +27791,7 @@
   "147_10": "828d0ed7cdb9ab58",
   "147_11": "828d0ed7cdb9ab58",
   "147_12": "828d0ed7cdb9ab58",
+  "147_125": "828d0ed7cdb9ab58",
   "147_13": "828d0ed7cdb9ab58",
   "147_134": "828d0ed7cdb9ab58",
   "147_135": "828d0ed7cdb9ab58",
