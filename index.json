@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:37:53",
+ "updated": "2026-12-11T23:52:04",
  "tunes": [
   {
    "path": "tunes/All Motor/FWD Import 1__na__4 Cyl FWD All Motor__Fwd/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
@@ -5258,7 +5258,7 @@
   },
   {
    "path": "tunes/Outlaw 275/Outlaw 35__nitrous__Outlaw 275 Nitrous (1)__Radial275/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
-   "sha": "a801c7c21de23737",
+   "sha": "2a9bb3d10d5a1277",
    "class": "Outlaw 275",
    "car": "Outlaw 35",
    "engine": "Outlaw 275 Nitrous (1)",
