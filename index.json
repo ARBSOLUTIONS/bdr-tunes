@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:10:22",
+ "updated": "2026-12-11T11:22:50",
  "tunes": [
   {
    "path": "tunes/All Motor/FWD Import 1__na__4 Cyl FWD All Motor__Fwd/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
@@ -4524,6 +4524,24 @@
    "sixty": 0.8375477,
    "date": "2026-12-10T13:27:01",
    "kind": "winning"
+  },
+  {
+   "path": "tunes/Outlaw 275/Outlaw 31__centrifugal__Outlaw 275 Centrifugal (1)__Radial275/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
+   "sha": "68044a7a012289a5",
+   "class": "Outlaw 275",
+   "car": "Outlaw 31",
+   "engine": "Outlaw 275 Centrifugal (1)",
+   "engineId": 129,
+   "tire": "Radial275",
+   "carId": 144,
+   "adder": "centrifugal",
+   "cond": "SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp",
+   "dt": "Converter",
+   "et": 5.5551,
+   "mph": 236.025055,
+   "sixty": 0.8404368,
+   "date": "2026-12-11T11:22:43",
+   "kind": "fastest"
   },
   {
    "path": "tunes/Outlaw 275/Outlaw 31__turbo__Outlaw 275 Twin Turbo (1)__Radial275/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
@@ -29067,6 +29085,7 @@
   "144_12": "a177b1493bf1f869",
   "144_125": "a177b1493bf1f869",
   "144_127": "a177b1493bf1f869",
+  "144_129": "a177b1493bf1f869",
   "144_13": "a177b1493bf1f869",
   "144_14": "a177b1493bf1f869",
   "144_15": "a177b1493bf1f869",
