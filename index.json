@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T00:37:47",
+ "updated": "2026-12-12T00:44:18",
  "tunes": [
   {
    "path": "tunes/All Motor/FWD Import 1__na__4 Cyl FWD All Motor__Fwd/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
@@ -5470,6 +5470,24 @@
    "mph": 235.972672,
    "sixty": 0.838209033,
    "date": "2026-12-11T13:23:45",
+   "kind": "fastest"
+  },
+  {
+   "path": "tunes/Outlaw 275/Outlaw 38__nitrous__Outlaw 275 Nitrous (1)__Radial275/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
+   "sha": "367a1f537b40bc4b",
+   "class": "Outlaw 275",
+   "car": "Outlaw 38",
+   "engine": "Outlaw 275 Nitrous (1)",
+   "engineId": 131,
+   "tire": "Radial275",
+   "carId": 155,
+   "adder": "nitrous",
+   "cond": "SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp",
+   "dt": "Converter",
+   "et": 5.5577,
+   "mph": 236.015244,
+   "sixty": 0.8413632,
+   "date": "2026-12-12T00:44:10",
    "kind": "fastest"
   },
   {
@@ -30003,6 +30021,7 @@
   "155_127": "60435c242974bda0",
   "155_129": "60435c242974bda0",
   "155_13": "60435c242974bda0",
+  "155_131": "60435c242974bda0",
   "155_14": "60435c242974bda0",
   "155_15": "60435c242974bda0",
   "155_16": "60435c242974bda0",
