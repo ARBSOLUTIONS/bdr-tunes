@@ -29,8 +29,8 @@
   "Ratio6": 1.55,
   "Ratio7": 1.48,
   "RatioF": 2.325,
-  "Timing1": 12.6,
-  "Timing2": 23.6,
+  "Timing1": 10.3,
+  "Timing2": 25.9,
   "Timing3": 27.7,
   "Timing4": 30.0,
   "Timing5": 30.0,
@@ -50,11 +50,11 @@
   "FLForce": 12000.0,
   "FLLength": 0.15,
   "FLBump": 2000.0,
-  "FLRebound": 7700.0,
+  "FLRebound": 7450.0,
   "FRForce": 12000.0,
   "FRLength": 0.15,
   "FRBump": 2000.0,
-  "FRRebound": 7700.0,
+  "FRRebound": 7450.0,
   "RLForce": 18850.0,
   "RLLength": 0.15,
   "RLBump": 2000.0,
@@ -146,5 +146,5 @@
   "ConverterAmount4": 89.0,
   "ConverterAmount5": 90.0,
   "ConverterAmount6": 92.0,
-  "Name": "BDR - Outlaw 25 - Outlaw 275 Nitrous (1) - Converter - 5.557"
+  "Name": "BDR - Outlaw 25 - Outlaw 275 Nitrous (1) - Converter - 5.556"
 }
