@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T08:55:54",
+ "updated": "2026-12-11T09:34:48",
  "tunes": [
   {
    "path": "tunes/All Motor/FWD Import 1__na__4 Cyl FWD All Motor__Fwd/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
@@ -3815,6 +3815,25 @@
    "date": "2026-11-26T13:24:40",
    "kind": "winning",
    "preset": "presets/BDR - Outlaw 24 - Outlaw 275 Centrifugal (1) - Clutch - 5.632.json"
+  },
+  {
+   "path": "tunes/Outlaw 275/Outlaw 24__centrifugal__Outlaw 275 Centrifugal (1)__Radial275/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
+   "sha": "5a19bdd34a4f2bc6",
+   "class": "Outlaw 275",
+   "car": "Outlaw 24",
+   "engine": "Outlaw 275 Centrifugal (1)",
+   "engineId": 129,
+   "tire": "Radial275",
+   "carId": 104,
+   "adder": "centrifugal",
+   "cond": "SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp",
+   "dt": "Converter",
+   "et": 5.5737,
+   "mph": 235.888474,
+   "sixty": 0.8384131,
+   "date": "2026-12-11T09:34:38",
+   "kind": "fastest",
+   "preset": "presets/BDR - Outlaw 24 - Outlaw 275 Centrifugal (1) - Converter - 5.574.json"
   },
   {
    "path": "tunes/Outlaw 275/Outlaw 24__nitrous__Outlaw 275 Nitrous (1)__Radial275/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
