@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:07:42",
+ "updated": "2026-12-11T05:23:23",
  "tunes": [
   {
    "path": "tunes/All Motor/FWD Import 1__na__4 Cyl FWD All Motor__Fwd/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
@@ -4911,7 +4911,7 @@
   },
   {
    "path": "tunes/Outlaw 275/Outlaw 9__centrifugal__Outlaw 275 Centrifugal (1)__Radial275/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
-   "sha": "baf45a3f70408d10",
+   "sha": "fd3b10f77f868cae",
    "class": "Outlaw 275",
    "car": "Outlaw 9",
    "engine": "Outlaw 275 Centrifugal (1)",
@@ -4921,10 +4921,10 @@
    "adder": "centrifugal",
    "cond": "SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp",
    "dt": "Converter",
-   "et": 5.573,
-   "mph": 234.1592,
-   "sixty": 0.8349206,
-   "date": "2026-12-11T05:07:35",
+   "et": 5.5727,
+   "mph": 234.114059,
+   "sixty": 0.8336783,
+   "date": "2026-12-11T05:23:15",
    "kind": "fastest",
    "preset": "presets/BDR - Outlaw 9 - Outlaw 275 Centrifugal (1) - Converter - 5.573.json"
   },
