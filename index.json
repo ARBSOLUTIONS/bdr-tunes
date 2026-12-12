@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:11:14",
+ "updated": "2026-12-12T07:26:30",
  "tunes": [
   {
    "path": "tunes/All Motor/FWD Import 1__na__4 Cyl FWD All Motor__Fwd/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
@@ -21815,6 +21815,25 @@
    "date": "2026-11-26T10:55:47",
    "kind": "winning",
    "preset": "presets/BDR - Pro Mod 2 - 315 Turbo (1) - Clutch - 5.523.json"
+  },
+  {
+   "path": "tunes/Radial 315/Pro Mod 2__turbo__315 Turbo (1)__Radial315/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
+   "sha": "726d4f4e7e8d1d41",
+   "class": "Radial 315",
+   "car": "Pro Mod 2",
+   "engine": "315 Turbo (1)",
+   "engineId": 5,
+   "tire": "Radial315",
+   "carId": 37,
+   "adder": "turbo",
+   "cond": "SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp",
+   "dt": "Converter",
+   "et": 5.5804,
+   "mph": 226.24231,
+   "sixty": 0.8524482,
+   "date": "2026-12-12T07:26:22",
+   "kind": "winning",
+   "preset": "presets/BDR - Pro Mod 2 - 315 Turbo (1) - Converter - 5.580.json"
   },
   {
    "path": "tunes/Radial 315/Pro Mod 3__blower__315 Blower (1)__Radial315/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
