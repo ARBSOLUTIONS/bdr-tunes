@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T08:44:51",
+ "updated": "2026-12-12T08:56:24",
  "tunes": [
   {
    "path": "tunes/All Motor/FWD Import 1__na__4 Cyl FWD All Motor__Fwd/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
@@ -22502,7 +22502,7 @@
   },
   {
    "path": "tunes/Radial 315/Pro Mod 8__turbo__315 Turbo (1)__Radial315/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
-   "sha": "829575847c1cb9d6",
+   "sha": "0b467c38a359efc1",
    "class": "Radial 315",
    "car": "Pro Mod 8",
    "engine": "315 Turbo (1)",
