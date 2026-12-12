@@ -29,9 +29,9 @@
   "Ratio6": 1.55,
   "Ratio7": 1.48,
   "RatioF": 1.375,
-  "Timing1": 1.0,
+  "Timing1": 5.1,
   "Timing2": 14.3,
-  "Timing3": 25.8,
+  "Timing3": 28.1,
   "Timing4": 30.0,
   "Timing5": 30.0,
   "Timing6": 30.0,
@@ -146,5 +146,5 @@
   "ConverterAmount4": 91.0,
   "ConverterAmount5": 94.0,
   "ConverterAmount6": 96.0,
-  "Name": "BDR - Pro Mod 4 - 315 Centrifugal (1) - Converter - 5.572"
+  "Name": "BDR - Pro Mod 4 - 315 Centrifugal (1) - Converter - 5.567"
 }
