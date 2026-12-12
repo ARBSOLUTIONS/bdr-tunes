@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T21:30:50",
+ "updated": "2026-12-12T21:36:25",
  "tunes": [
   {
    "path": "tunes/All Motor/FWD Import 1__na__4 Cyl FWD All Motor__Fwd/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
@@ -22441,6 +22441,24 @@
    "kind": "winning"
   },
   {
+   "path": "tunes/Radial 315/Pro Mod 23__nitrous__315 Nitrous (1)__Radial315/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
+   "sha": "8194452b4060073e",
+   "class": "Radial 315",
+   "car": "Pro Mod 23",
+   "engine": "315 Nitrous (1)",
+   "engineId": 7,
+   "tire": "Radial315",
+   "carId": 152,
+   "adder": "nitrous",
+   "cond": "SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp",
+   "dt": "Converter",
+   "et": 5.5048,
+   "mph": 243.76683,
+   "sixty": 0.854556143,
+   "date": "2026-12-12T21:36:17",
+   "kind": "winning"
+  },
+  {
    "path": "tunes/Radial 315/Pro Mod 23__turbo__315 Turbo (1)__Radial315/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
    "sha": "53ea2a31709c66e6",
    "class": "Radial 315",
@@ -31638,6 +31656,7 @@
   "152_4": "e1ca1a1c62f1e738",
   "152_5": "e1ca1a1c62f1e738",
   "152_6": "e1ca1a1c62f1e738",
+  "152_7": "e1ca1a1c62f1e738",
   "153_10": "6ee37af0b708d603",
   "153_11": "6ee37af0b708d603",
   "153_12": "6ee37af0b708d603",
