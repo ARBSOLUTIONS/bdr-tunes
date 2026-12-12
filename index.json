@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T06:36:20",
+ "updated": "2026-12-12T06:54:20",
  "tunes": [
   {
    "path": "tunes/All Motor/FWD Import 1__na__4 Cyl FWD All Motor__Fwd/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
@@ -21686,6 +21686,24 @@
    "kind": "winning"
   },
   {
+   "path": "tunes/Radial 315/Pro Mod 22__blower__315 Blower (1)__Radial315/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
+   "sha": "94d1292f94763a94",
+   "class": "Radial 315",
+   "car": "Pro Mod 22",
+   "engine": "315 Blower (1)",
+   "engineId": 4,
+   "tire": "Radial315",
+   "carId": 151,
+   "adder": "blower",
+   "cond": "SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp",
+   "dt": "Converter",
+   "et": 5.7718,
+   "mph": 232.810532,
+   "sixty": 0.891302049,
+   "date": "2026-12-12T06:54:12",
+   "kind": "fastest"
+  },
+  {
    "path": "tunes/Radial 315/Pro Mod 2__blower__315 Blower (1)__Radial315/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
    "sha": "2f88b6d49232c486",
    "class": "Radial 315",
@@ -30376,6 +30394,7 @@
   "151_130": "d60588679a2e6f80",
   "151_2": "d60588679a2e6f80",
   "151_3": "d60588679a2e6f80",
+  "151_4": "d60588679a2e6f80",
   "152_0": "e1ca1a1c62f1e738",
   "152_1": "e1ca1a1c62f1e738",
   "152_124": "e1ca1a1c62f1e738",
