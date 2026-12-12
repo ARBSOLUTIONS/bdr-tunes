@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T22:16:34",
+ "updated": "2026-12-12T22:49:31",
  "tunes": [
   {
    "path": "tunes/All Motor/FWD Import 1__na__4 Cyl FWD All Motor__Fwd/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
@@ -9430,6 +9430,25 @@
    "date": "2026-11-17T15:56:46",
    "kind": "winning",
    "preset": "presets/BDR - Pro Mod 6 - Pro Mod Blower (1) - Clutch - 5.244.json"
+  },
+  {
+   "path": "tunes/Outlaw Pro Mod/Pro Mod 6__blower__Pro Mod Blower (1)__Slick36/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
+   "sha": "8f35584b1a366d76",
+   "class": "Outlaw Pro Mod",
+   "car": "Pro Mod 6",
+   "engine": "Pro Mod Blower (1)",
+   "engineId": 84,
+   "tire": "Slick36",
+   "carId": 32,
+   "adder": "blower",
+   "cond": "SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp",
+   "dt": "Converter",
+   "et": 5.2631,
+   "mph": 267.7503,
+   "sixty": 0.8635905,
+   "date": "2026-12-12T22:49:23",
+   "kind": "fastest",
+   "preset": "presets/BDR - Pro Mod 6 - Pro Mod Blower (1) - Converter - 5.263.json"
   },
   {
    "path": "tunes/Outlaw Pro Mod/Pro Mod 6__centrifugal__Pro Mod Centrifugal (1)__Slick36/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
