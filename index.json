@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T13:15:36",
+ "updated": "2026-12-12T13:21:48",
  "tunes": [
   {
    "path": "tunes/All Motor/FWD Import 1__na__4 Cyl FWD All Motor__Fwd/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
@@ -22415,6 +22415,25 @@
    "date": "2026-11-26T13:11:05",
    "kind": "winning",
    "preset": "presets/BDR - Pro Mod 5 - 315 Centrifugal (1) - Clutch - 5.576.json"
+  },
+  {
+   "path": "tunes/Radial 315/Pro Mod 5__centrifugal__315 Centrifugal (1)__Radial315/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
+   "sha": "89846cd793d7b66a",
+   "class": "Radial 315",
+   "car": "Pro Mod 5",
+   "engine": "315 Centrifugal (1)",
+   "engineId": 6,
+   "tire": "Radial315",
+   "carId": 31,
+   "adder": "centrifugal",
+   "cond": "SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp",
+   "dt": "Converter",
+   "et": 5.5532,
+   "mph": 240.69986,
+   "sixty": 0.85296917,
+   "date": "2026-12-12T13:21:41",
+   "kind": "winning",
+   "preset": "presets/BDR - Pro Mod 5 - 315 Centrifugal (1) - Converter - 5.553.json"
   },
   {
    "path": "tunes/Radial 315/Pro Mod 5__nitrous__315 Nitrous (1)__Radial315/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
