@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T14:20:44",
+ "updated": "2026-12-13T14:50:12",
  "tunes": [
   {
    "path": "tunes/All Motor/FWD Import 1__na__4 Cyl FWD All Motor__Fwd/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
@@ -8992,6 +8992,25 @@
    "date": "2026-11-18T03:22:01",
    "kind": "fastest",
    "preset": "presets/BDR - Pro Mod 13 - Pro Mod Nitrous (1) - Clutch - 5.470.json"
+  },
+  {
+   "path": "tunes/Outlaw Pro Mod/Pro Mod 13__nitrous__Pro Mod Nitrous (1)__Slick36/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
+   "sha": "49812e34dc29f525",
+   "class": "Outlaw Pro Mod",
+   "car": "Pro Mod 13",
+   "engine": "Pro Mod Nitrous (1)",
+   "engineId": 87,
+   "tire": "Slick36",
+   "carId": 81,
+   "adder": "nitrous",
+   "cond": "SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp",
+   "dt": "Converter",
+   "et": 5.2583,
+   "mph": 269.116333,
+   "sixty": 0.8745853,
+   "date": "2026-12-13T14:50:01",
+   "kind": "winning",
+   "preset": "presets/BDR - Pro Mod 13 - Pro Mod Nitrous (1) - Converter - 5.258.json"
   },
   {
    "path": "tunes/Outlaw Pro Mod/Pro Mod 13__turbo__Pro Mod Turbo (1)__Slick36/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
