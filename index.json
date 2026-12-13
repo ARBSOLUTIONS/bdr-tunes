@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T20:45:43",
+ "updated": "2026-12-13T21:02:25",
  "tunes": [
   {
    "path": "tunes/All Motor/FWD Import 1__na__4 Cyl FWD All Motor__Fwd/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
@@ -21601,6 +21601,24 @@
    "kind": "fastest"
   },
   {
+   "path": "tunes/Pro Street/Outlaw 23__blower__Pro Street Blower (1)__Slick105/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
+   "sha": "9443a4dfaa0b2352",
+   "class": "Pro Street",
+   "car": "Outlaw 23",
+   "engine": "Pro Street Blower (1)",
+   "engineId": 21,
+   "tire": "Slick105",
+   "carId": 103,
+   "adder": "blower",
+   "cond": "SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp",
+   "dt": "Converter",
+   "et": 6.3914,
+   "mph": 203.477219,
+   "sixty": 0.958562434,
+   "date": "2026-12-13T21:02:13",
+   "kind": "fastest"
+  },
+  {
    "path": "tunes/Pro Street/Outlaw 24__blower__Pro Street Blower (1)__Slick105/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
    "sha": "a125a167522369a8",
    "class": "Pro Street",
@@ -33174,6 +33192,7 @@
   "103_17": "72cb820ca23471d8",
   "103_18": "72cb820ca23471d8",
   "103_19": "72cb820ca23471d8",
+  "103_21": "72cb820ca23471d8",
   "104_10": "69728e8bed855948",
   "104_11": "69728e8bed855948",
   "104_12": "69728e8bed855948",
