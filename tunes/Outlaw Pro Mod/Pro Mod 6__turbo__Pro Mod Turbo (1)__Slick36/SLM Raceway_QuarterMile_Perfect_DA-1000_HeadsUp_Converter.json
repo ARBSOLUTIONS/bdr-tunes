@@ -35,11 +35,11 @@
   "trackIndex": 0
  },
  "fastest": {
-  "aiEt": 5.277699947357178,
-  "date": "2026-12-13T05:00:53",
-  "eighth": 3.44333982,
-  "et": 5.2872,
-  "mph": 269.619263,
+  "aiEt": 5.247662544250488,
+  "date": "2026-12-13T05:18:30",
+  "eighth": 3.41615438,
+  "et": 5.2683,
+  "mph": 269.452362,
   "shifting": {
    "manualShiftAt": null,
    "maxRPM": 9700.0,
@@ -47,8 +47,8 @@
    "shiftLightRPM": 8350.0,
    "shiftType": 1
   },
-  "sixty": 0.8838917,
-  "threeThirty": 2.31779718,
+  "sixty": 0.87713933,
+  "threeThirty": 2.30155325,
   "tune": {
    "Boost1": 1.3,
    "Boost2": 1.3,
@@ -88,12 +88,12 @@
    "IdleRPM": 1000.0,
    "LaunchControlRPM": 2500.0,
    "MaxRPM": 9700.0,
-   "RLBump": 2150.0,
-   "RLForce": 11200.0,
+   "RLBump": 2650.0,
+   "RLForce": 12000.0,
    "RLLength": 0.2,
    "RLRebound": 4850.0,
-   "RRBump": 2000.0,
-   "RRForce": 11200.0,
+   "RRBump": 2500.0,
+   "RRForce": 12000.0,
    "RRLength": 0.2,
    "RRRebound": 4850.0,
    "Ratio1": 5.8,
@@ -122,7 +122,7 @@
    "Timing17": 30.0,
    "Timing18": 30.0,
    "Timing19": 30.0,
-   "Timing2": 22.5,
+   "Timing2": 20.2,
    "Timing3": 24.8,
    "Timing4": 27.7,
    "Timing5": 30.0,
@@ -133,25 +133,25 @@
    "VariableEngagementRPM": 0.0,
    "WheelSpacing": 0.0,
    "WheelSpacingFront": 0.0,
-   "WheelieBarMaximum": -2.2,
+   "WheelieBarMaximum": -1.0,
    "WheelieBarMinimum": -4.2,
    "WheelieControl1": 0,
    "WheelieControl2": 0,
    "WheelieControl3": 0
   },
   "validation": {
-   "aiEtMean": 5.2985,
+   "aiEtMean": null,
    "count": 5,
    "ets": [
-    5.281492233276367,
-    5.272714614868164,
-    5.2909417152404785,
-    5.28526496887207,
-    5.305651664733887
+    5.258632183074951,
+    5.309560298919678,
+    5.266561031341553,
+    5.261561393737793,
+    5.245169639587402
    ],
-   "maxLateral": 1.68093908,
+   "maxLateral": 1.24691379,
    "passed": true,
-   "wins": 3
+   "wins": 5
   }
  },
  "identity": {
@@ -265,11 +265,11 @@
   "wheelieBarLive": true
  },
  "winning": {
-  "aiEt": 5.277699947357178,
-  "date": "2026-12-13T05:00:53",
-  "eighth": 3.44333982,
-  "et": 5.2872,
-  "mph": 269.619263,
+  "aiEt": 5.247662544250488,
+  "date": "2026-12-13T05:18:30",
+  "eighth": 3.41615438,
+  "et": 5.2683,
+  "mph": 269.452362,
   "shifting": {
    "manualShiftAt": null,
    "maxRPM": 9700.0,
@@ -277,8 +277,8 @@
    "shiftLightRPM": 8350.0,
    "shiftType": 1
   },
-  "sixty": 0.8838917,
-  "threeThirty": 2.31779718,
+  "sixty": 0.87713933,
+  "threeThirty": 2.30155325,
   "tune": {
    "Boost1": 1.3,
    "Boost2": 1.3,
@@ -318,12 +318,12 @@
    "IdleRPM": 1000.0,
    "LaunchControlRPM": 2500.0,
    "MaxRPM": 9700.0,
-   "RLBump": 2150.0,
-   "RLForce": 11200.0,
+   "RLBump": 2650.0,
+   "RLForce": 12000.0,
    "RLLength": 0.2,
    "RLRebound": 4850.0,
-   "RRBump": 2000.0,
-   "RRForce": 11200.0,
+   "RRBump": 2500.0,
+   "RRForce": 12000.0,
    "RRLength": 0.2,
    "RRRebound": 4850.0,
    "Ratio1": 5.8,
@@ -352,7 +352,7 @@
    "Timing17": 30.0,
    "Timing18": 30.0,
    "Timing19": 30.0,
-   "Timing2": 22.5,
+   "Timing2": 20.2,
    "Timing3": 24.8,
    "Timing4": 27.7,
    "Timing5": 30.0,
@@ -363,25 +363,25 @@
    "VariableEngagementRPM": 0.0,
    "WheelSpacing": 0.0,
    "WheelSpacingFront": 0.0,
-   "WheelieBarMaximum": -2.2,
+   "WheelieBarMaximum": -1.0,
    "WheelieBarMinimum": -4.2,
    "WheelieControl1": 0,
    "WheelieControl2": 0,
    "WheelieControl3": 0
   },
   "validation": {
-   "aiEtMean": 5.2985,
+   "aiEtMean": null,
    "count": 5,
    "ets": [
-    5.281492233276367,
-    5.272714614868164,
-    5.2909417152404785,
-    5.28526496887207,
-    5.305651664733887
+    5.258632183074951,
+    5.309560298919678,
+    5.266561031341553,
+    5.261561393737793,
+    5.245169639587402
    ],
-   "maxLateral": 1.68093908,
+   "maxLateral": 1.24691379,
    "passed": true,
-   "wins": 3
+   "wins": 5
   }
  }
 }
