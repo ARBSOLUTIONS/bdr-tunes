@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T18:09:59",
+ "updated": "2026-12-13T18:18:15",
  "tunes": [
   {
    "path": "tunes/All Motor/FWD Import 1__na__4 Cyl FWD All Motor__Fwd/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
@@ -22398,6 +22398,25 @@
    "date": "2026-11-25T19:54:21",
    "kind": "winning",
    "preset": "presets/BDR - Outlaw 8 - Pro Street Blower (1) - Clutch - 6.394.json"
+  },
+  {
+   "path": "tunes/Pro Street/Outlaw 8__blower__Pro Street Blower (1)__Slick105/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
+   "sha": "c5cdbec23c4b2f98",
+   "class": "Pro Street",
+   "car": "Outlaw 8",
+   "engine": "Pro Street Blower (1)",
+   "engineId": 21,
+   "tire": "Slick105",
+   "carId": 47,
+   "adder": "blower",
+   "cond": "SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp",
+   "dt": "Converter",
+   "et": 6.3686,
+   "mph": 199.190521,
+   "sixty": 0.9221741,
+   "date": "2026-12-13T18:18:07",
+   "kind": "fastest",
+   "preset": "presets/BDR - Outlaw 8 - Pro Street Blower (1) - Converter - 6.369.json"
   },
   {
    "path": "tunes/Pro Street/Outlaw 8__centrifugal__Pro Street Centrifugal (1)__Slick105/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
