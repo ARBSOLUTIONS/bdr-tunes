@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T02:55:26",
+ "updated": "2026-12-14T03:03:54",
  "tunes": [
   {
    "path": "tunes/All Motor/FWD Import 1__na__4 Cyl FWD All Motor__Fwd/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
@@ -21790,6 +21790,25 @@
    "date": "2026-11-25T10:16:40",
    "kind": "winning",
    "preset": "presets/BDR - Outlaw 21 - Pro Street Twin Turbo (1) - Clutch - 6.266.json"
+  },
+  {
+   "path": "tunes/Pro Street/Outlaw 21__turbo__Pro Street Twin Turbo (1)__Slick105/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
+   "sha": "cdbc27ef7c1c3317",
+   "class": "Pro Street",
+   "car": "Outlaw 21",
+   "engine": "Pro Street Twin Turbo (1)",
+   "engineId": 22,
+   "tire": "Slick105",
+   "carId": 84,
+   "adder": "turbo",
+   "cond": "SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp",
+   "dt": "Converter",
+   "et": 6.2524,
+   "mph": 208.136642,
+   "sixty": 0.938368738,
+   "date": "2026-12-14T03:03:18",
+   "kind": "winning",
+   "preset": "presets/BDR - Outlaw 21 - Pro Street Twin Turbo (1) - Converter - 6.252.json"
   },
   {
    "path": "tunes/Pro Street/Outlaw 22__blower__Pro Street Blower (1)__Slick105/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
