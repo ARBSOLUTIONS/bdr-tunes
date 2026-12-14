@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:24:38",
+ "updated": "2026-12-14T10:32:28",
  "tunes": [
   {
    "path": "tunes/All Motor/FWD Import 1__na__4 Cyl FWD All Motor__Fwd/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
@@ -23474,6 +23474,24 @@
    "kind": "winning"
   },
   {
+   "path": "tunes/Pro Street/Outlaw 37__centrifugal__Pro Street Centrifugal (1)__Slick105/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
+   "sha": "f67fc2b179fadcb5",
+   "class": "Pro Street",
+   "car": "Outlaw 37",
+   "engine": "Pro Street Centrifugal (1)",
+   "engineId": 23,
+   "tire": "Slick105",
+   "carId": 154,
+   "adder": "centrifugal",
+   "cond": "SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp",
+   "dt": "Converter",
+   "et": 6.3032,
+   "mph": 206.110336,
+   "sixty": 0.9442583,
+   "date": "2026-12-14T10:32:19",
+   "kind": "fastest"
+  },
+  {
    "path": "tunes/Pro Street/Outlaw 37__turbo__Pro Street Twin Turbo (1)__Slick105/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
    "sha": "f2beb43c478bd671",
    "class": "Pro Street",
@@ -35385,6 +35403,7 @@
   "154_19": "4e60c39090759883",
   "154_21": "4e60c39090759883",
   "154_22": "4e60c39090759883",
+  "154_23": "4e60c39090759883",
   "155_10": "60435c242974bda0",
   "155_11": "60435c242974bda0",
   "155_12": "60435c242974bda0",
