@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T18:33:02",
+ "updated": "2026-12-14T18:49:09",
  "tunes": [
   {
    "path": "tunes/All Motor/FWD Import 1__na__4 Cyl FWD All Motor__Fwd/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
@@ -1444,6 +1444,25 @@
    "date": "2026-11-25T15:15:31",
    "kind": "winning",
    "preset": "presets/BDR - Outlaw 11 - Limited Single Turbo (1) - Clutch - 7.250.json"
+  },
+  {
+   "path": "tunes/Limited Street/Outlaw 11__turbo__Limited Single Turbo (1)__Radial235/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
+   "sha": "da55f342706ae188",
+   "class": "Limited Street",
+   "car": "Outlaw 11",
+   "engine": "Limited Single Turbo (1)",
+   "engineId": 28,
+   "tire": "Radial235",
+   "carId": 26,
+   "adder": "turbo",
+   "cond": "SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp",
+   "dt": "Converter",
+   "et": 7.0706,
+   "mph": 178.463455,
+   "sixty": 1.038396,
+   "date": "2026-12-14T18:48:59",
+   "kind": "winning",
+   "preset": "presets/BDR - Outlaw 11 - Limited Single Turbo (1) - Converter - 7.071.json"
   },
   {
    "path": "tunes/Limited Street/Outlaw 12__turbo__Limited Single Turbo (1)__Radial235/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
