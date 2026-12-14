@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T08:25:51",
+ "updated": "2026-12-14T08:33:23",
  "tunes": [
   {
    "path": "tunes/All Motor/FWD Import 1__na__4 Cyl FWD All Motor__Fwd/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
@@ -22057,6 +22057,24 @@
    "kind": "fastest"
   },
   {
+   "path": "tunes/Pro Street/Outlaw 22__centrifugal__Pro Street Centrifugal (1)__Slick105/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
+   "sha": "9d3fb26f0b1c3ce9",
+   "class": "Pro Street",
+   "car": "Outlaw 22",
+   "engine": "Pro Street Centrifugal (1)",
+   "engineId": 23,
+   "tire": "Slick105",
+   "carId": 102,
+   "adder": "centrifugal",
+   "cond": "SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp",
+   "dt": "Converter",
+   "et": 6.3088,
+   "mph": 205.907257,
+   "sixty": 0.946894348,
+   "date": "2026-12-14T08:33:15",
+   "kind": "fastest"
+  },
+  {
    "path": "tunes/Pro Street/Outlaw 22__turbo__Pro Street Twin Turbo (1)__Slick105/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
    "sha": "33510b9526ca9798",
    "class": "Pro Street",
@@ -34563,6 +34581,7 @@
   "102_19": "d037706f8fd8ac59",
   "102_21": "d037706f8fd8ac59",
   "102_22": "d037706f8fd8ac59",
+  "102_23": "d037706f8fd8ac59",
   "103_10": "72cb820ca23471d8",
   "103_11": "72cb820ca23471d8",
   "103_12": "72cb820ca23471d8",
