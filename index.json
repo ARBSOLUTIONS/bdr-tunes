@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T15:21:12",
+ "updated": "2026-12-14T15:29:28",
  "tunes": [
   {
    "path": "tunes/All Motor/FWD Import 1__na__4 Cyl FWD All Motor__Fwd/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
@@ -23343,6 +23343,24 @@
    "kind": "fastest"
   },
   {
+   "path": "tunes/Pro Street/Outlaw 31__nitrous__Pro Street Nitrous (1)__Slick105/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
+   "sha": "873cb74239399327",
+   "class": "Pro Street",
+   "car": "Outlaw 31",
+   "engine": "Pro Street Nitrous (1)",
+   "engineId": 24,
+   "tire": "Slick105",
+   "carId": 144,
+   "adder": "nitrous",
+   "cond": "SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp",
+   "dt": "Converter",
+   "et": 6.2276,
+   "mph": 212.98381,
+   "sixty": 0.9551047,
+   "date": "2026-12-14T15:29:17",
+   "kind": "winning"
+  },
+  {
    "path": "tunes/Pro Street/Outlaw 31__turbo__Pro Street Twin Turbo (1)__Slick105/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
    "sha": "65d6b583f355479b",
    "class": "Pro Street",
@@ -35798,6 +35816,7 @@
   "144_21": "a177b1493bf1f869",
   "144_22": "a177b1493bf1f869",
   "144_23": "a177b1493bf1f869",
+  "144_24": "a177b1493bf1f869",
   "145_10": "5cc2ba9cde2dc6cd",
   "145_11": "5cc2ba9cde2dc6cd",
   "145_12": "5cc2ba9cde2dc6cd",
