@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T06:21:18",
+ "updated": "2026-12-14T06:28:43",
  "tunes": [
   {
    "path": "tunes/All Motor/FWD Import 1__na__4 Cyl FWD All Motor__Fwd/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
@@ -23780,6 +23780,25 @@
    "date": "2026-11-25T10:52:00",
    "kind": "fastest",
    "preset": "presets/BDR - Outlaw 8 - Pro Street Centrifugal (1) - Clutch - 6.518.json"
+  },
+  {
+   "path": "tunes/Pro Street/Outlaw 8__centrifugal__Pro Street Centrifugal (1)__Slick105/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
+   "sha": "d17fe07159506b52",
+   "class": "Pro Street",
+   "car": "Outlaw 8",
+   "engine": "Pro Street Centrifugal (1)",
+   "engineId": 23,
+   "tire": "Slick105",
+   "carId": 47,
+   "adder": "centrifugal",
+   "cond": "SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp",
+   "dt": "Converter",
+   "et": 6.2734,
+   "mph": 206.728241,
+   "sixty": 0.9269489,
+   "date": "2026-12-14T06:28:35",
+   "kind": "fastest",
+   "preset": "presets/BDR - Outlaw 8 - Pro Street Centrifugal (1) - Converter - 6.273.json"
   },
   {
    "path": "tunes/Pro Street/Outlaw 8__nitrous__Pro Street Nitrous (1)__Slick105/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
