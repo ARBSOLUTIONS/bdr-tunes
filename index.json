@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T00:57:24",
+ "updated": "2026-12-15T01:17:58",
  "tunes": [
   {
    "path": "tunes/All Motor/FWD Import 1__na__4 Cyl FWD All Motor__Fwd/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
@@ -2124,6 +2124,24 @@
    "sixty": 1.03322852,
    "date": "2026-12-15T00:57:09",
    "kind": "winning"
+  },
+  {
+   "path": "tunes/Limited Street/Outlaw 29__turbo__Limited Single Turbo (1)__Radial235/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
+   "sha": "0513d853715c6d32",
+   "class": "Limited Street",
+   "car": "Outlaw 29",
+   "engine": "Limited Single Turbo (1)",
+   "engineId": 28,
+   "tire": "Radial235",
+   "carId": 142,
+   "adder": "turbo",
+   "cond": "SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp",
+   "dt": "Converter",
+   "et": 7.0535,
+   "mph": 179.245773,
+   "sixty": 1.03210652,
+   "date": "2026-12-15T01:17:43",
+   "kind": "fastest"
   },
   {
    "path": "tunes/Limited Street/Outlaw 2__turbo__Limited Single Turbo (1)__Radial235/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
@@ -36422,6 +36440,7 @@
   "142_22": "a53304f4f5fb1fa1",
   "142_23": "a53304f4f5fb1fa1",
   "142_24": "a53304f4f5fb1fa1",
+  "142_28": "a53304f4f5fb1fa1",
   "143_10": "f35e2bf2f2a57a8b",
   "143_11": "f35e2bf2f2a57a8b",
   "143_12": "f35e2bf2f2a57a8b",
