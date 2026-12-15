@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T08:15:03",
+ "updated": "2026-12-15T08:24:11",
  "tunes": [
   {
    "path": "tunes/All Motor/FWD Import 1__na__4 Cyl FWD All Motor__Fwd/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
@@ -1611,6 +1611,24 @@
    "date": "2026-12-14T19:49:44",
    "kind": "fastest",
    "preset": "presets/BDR - Outlaw 13 - Limited Single Turbo (1) - Converter - 7.202.json"
+  },
+  {
+   "path": "tunes/Limited Street/Outlaw 14__nitrous__Limited Nitrous (1)__Radial235/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
+   "sha": "df2a7d2b62aa1fbe",
+   "class": "Limited Street",
+   "car": "Outlaw 14",
+   "engine": "Limited Nitrous (1)",
+   "engineId": 29,
+   "tire": "Radial235",
+   "carId": 69,
+   "adder": "nitrous",
+   "cond": "SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp",
+   "dt": "Converter",
+   "et": 7.1025,
+   "mph": 178.3633,
+   "sixty": 1.03078365,
+   "date": "2026-12-15T08:24:01",
+   "kind": "fastest"
   },
   {
    "path": "tunes/Limited Street/Outlaw 14__turbo__Limited Single Turbo (1)__Radial235/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
@@ -37713,6 +37731,7 @@
   "69_23": "d82f615e93d0cc5d",
   "69_24": "d82f615e93d0cc5d",
   "69_28": "d82f615e93d0cc5d",
+  "69_29": "d82f615e93d0cc5d",
   "69_31": "d82f615e93d0cc5d",
   "70_10": "71d979ace1dc1dd2",
   "70_11": "71d979ace1dc1dd2",
