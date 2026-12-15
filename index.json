@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T09:32:40",
+ "updated": "2026-12-15T09:39:50",
  "tunes": [
   {
    "path": "tunes/All Motor/FWD Import 1__na__4 Cyl FWD All Motor__Fwd/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
@@ -1782,7 +1782,7 @@
   },
   {
    "path": "tunes/Limited Street/Outlaw 17__nitrous__Limited Nitrous (1)__Radial235/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
-   "sha": "0f7c787eec7505fa",
+   "sha": "819c407516d05d50",
    "class": "Limited Street",
    "car": "Outlaw 17",
    "engine": "Limited Nitrous (1)",
@@ -1792,11 +1792,11 @@
    "adder": "nitrous",
    "cond": "SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp",
    "dt": "Converter",
-   "et": 7.1001,
-   "mph": 178.275574,
-   "sixty": 1.03174937,
-   "date": "2026-12-15T09:32:31",
-   "kind": "fastest"
+   "et": 7.104,
+   "mph": 178.234238,
+   "sixty": 1.03214586,
+   "date": "2026-12-15T09:39:41",
+   "kind": "winning"
   },
   {
    "path": "tunes/Limited Street/Outlaw 17__turbo__Limited Single Turbo (1)__Radial235/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
