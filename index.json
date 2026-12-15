@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T03:12:39",
+ "updated": "2026-12-15T03:36:00",
  "tunes": [
   {
    "path": "tunes/All Motor/FWD Import 1__na__4 Cyl FWD All Motor__Fwd/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
@@ -2348,6 +2348,24 @@
    "date": "2026-12-15T03:12:11",
    "kind": "fastest",
    "preset": "presets/BDR - Outlaw 35 - Limited Single Turbo (1) - Converter - 7.056.json"
+  },
+  {
+   "path": "tunes/Limited Street/Outlaw 36__turbo__Limited Single Turbo (1)__Radial235/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Converter.json",
+   "sha": "2e80b5b502d0373b",
+   "class": "Limited Street",
+   "car": "Outlaw 36",
+   "engine": "Limited Single Turbo (1)",
+   "engineId": 28,
+   "tire": "Radial235",
+   "carId": 153,
+   "adder": "turbo",
+   "cond": "SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp",
+   "dt": "Converter",
+   "et": 7.0675,
+   "mph": 178.444153,
+   "sixty": 1.034159,
+   "date": "2026-12-15T03:35:50",
+   "kind": "fastest"
   },
   {
    "path": "tunes/Limited Street/Outlaw 3__turbo__Limited Single Turbo (1)__Radial235/SLM Raceway_QuarterMile_Perfect_DA-1000_HeadsUp_Clutch.json",
@@ -36769,6 +36787,7 @@
   "153_22": "6ee37af0b708d603",
   "153_23": "6ee37af0b708d603",
   "153_24": "6ee37af0b708d603",
+  "153_28": "6ee37af0b708d603",
   "154_10": "4e60c39090759883",
   "154_11": "4e60c39090759883",
   "154_12": "4e60c39090759883",
